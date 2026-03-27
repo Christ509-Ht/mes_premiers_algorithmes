@@ -1,0 +1,17 @@
+Exercice 1 : Faire un algorithme pour additionner deux nombres
+-Demander le premier nombre à l’utilisateur
+-Demander le deuxième nombre à l’utilisateur
+-Additionner les deux nombres
+-Afficher le résultat
+
+#Enonce 1 
+Algorithme_addition
+var a , b :entier
+Debut
+   Afficher("Entrer le premier nombre");
+   lire(a)
+   Afficher("Entrer le deuxieme nombre");
+   lire(b)
+   somme <-- a+b
+   Afficher("La somme de ces deux nombres est:",somme)
+Fin     
